@@ -4,7 +4,7 @@ https://github.com/danhduykhan98-droid<p align="center">
     <source media="(prefers-color-scheme: light)" srcset="docs/logo/light.svg">
     <img alt="HyperFrames" src="docs/logo/light.svg" width="300">
   </picture>
-</p>
+</p>Python
 
 <p align="center">
   <a href="https://www.npmjs.com/package/hyperframes"><img src="https://img.shields.io/npm/v/hyperframes.svg?style=flat" alt="npm version"></a>
